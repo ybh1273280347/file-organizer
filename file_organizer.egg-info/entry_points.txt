@@ -1,0 +1,2 @@
+[console_scripts]
+file-organizer = organize.cli:cli_main

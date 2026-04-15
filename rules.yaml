@@ -1,0 +1,197 @@
+# rules.yaml
+categories:
+  images:
+    name: "照片"
+    mime_types:
+      - "image/jpeg"
+      - "image/png"
+      - "image/gif"
+      - "image/bmp"
+      - "image/webp"
+    extensions:
+      - ".heic"
+      - ".raw"
+  documents:
+    name: "文档"
+    mime_types:
+      - "application/pdf"
+      - "application/msword"
+      - "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      - "application/vnd.ms-excel"
+      - "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      - "text/plain"
+      - "text/markdown"
+      - "text/x-tex"
+      - "text/x-latex"
+    extensions:
+      - ".txt"
+      - ".md"
+      - ".markdown"
+      - ".rst"
+      - ".tex"
+      - ".latex"
+  videos:
+    name: "影音"
+    mime_types:
+      - "video/mp4"
+      - "video/x-msvideo"
+      - "video/quicktime"
+      - "video/x-matroska"
+    extensions:
+      - ".mkv"
+      - ".avi"
+      - ".mov"
+      - ".flv"
+  archives:
+    name: "压缩包"
+    mime_types:
+      - "application/zip"
+      - "application/x-rar-compressed"
+      - "application/x-7z-compressed"
+      - "application/gzip"
+      - "application/x-tar"
+    extensions:
+      - ".rar"
+      - ".7z"
+      - ".tar"
+      - ".gz"
+  installers:
+    name: "安装包"
+    mime_types:
+      - "application/x-msdownload"
+      - "application/x-msi"
+      - "application/x-apple-diskimage"
+    extensions:
+      - ".exe"
+      - ".msi"
+      - ".dmg"
+      - ".deb"
+      - ".rpm"
+  programming:
+    name: "编程开发"
+    extensions:
+      # Python
+      - ".py"
+      - ".pyw"
+      - ".pyi"
+      - ".ipynb"
+      - ".whl"
+      # JavaScript / TypeScript
+      - ".js"
+      - ".jsx"
+      - ".ts"
+      - ".tsx"
+      - ".mjs"
+      - ".cjs"
+      - ".vue"
+      - ".svelte"
+      # Java / Kotlin
+      - ".java"
+      - ".kt"
+      - ".kts"
+      - ".class"
+      - ".jar"
+      - ".war"
+      # C / C++
+      - ".c"
+      - ".cpp"
+      - ".cc"
+      - ".cxx"
+      - ".h"
+      - ".hpp"
+      - ".hh"
+      - ".hxx"
+      # Go
+      - ".go"
+      # Rust
+      - ".rs"
+      # C# / .NET
+      - ".cs"
+      - ".vb"
+      - ".csproj"
+      - ".vbproj"
+      - ".sln"
+      # Swift / Objective-C
+      - ".swift"
+      - ".m"
+      - ".mm"
+      # PHP
+      - ".php"
+      - ".phtml"
+      # Ruby
+      - ".rb"
+      - ".rake"
+      - ".gemspec"
+      # Shell 脚本
+      - ".sh"
+      - ".bash"
+      - ".zsh"
+      - ".fish"
+      - ".ps1"
+      - ".bat"
+      - ".cmd"
+      # Web 相关
+      - ".html"
+      - ".htm"
+      - ".xhtml"
+      - ".css"
+      - ".scss"
+      - ".sass"
+      - ".less"
+      - ".styl"
+      # 配置文件 / 数据格式
+      - ".json"
+      - ".yaml"
+      - ".yml"
+      - ".toml"
+      - ".ini"
+      - ".cfg"
+      - ".conf"
+      - ".properties"
+      - ".env"
+      - ".xml"
+      - ".svg"
+      # 数据库
+      - ".sql"
+      - ".sqlite"
+      - ".db"
+      # 其他
+      - ".dockerfile"
+      - "Dockerfile"
+      - ".gitignore"
+      - ".gitattributes"
+      - ".editorconfig"
+      - ".prettierrc"
+      - ".eslintrc"
+      - ".babelrc"
+      # 二进制 / 库文件
+      - ".dll"
+      - ".so"
+      - ".dylib"
+      - ".a"
+      - ".lib"
+      - ".pdb"
+    mime_types:
+      - "text/x-python"
+      - "text/x-java-source"
+      - "text/x-c"
+      - "text/x-c++"
+      - "application/javascript"
+      - "application/json"
+      - "application/xml"
+      - "text/yaml"
+      - "application/sql"
+  system:
+    name: "系统文件"
+    extensions:
+      - ".ini"
+      - ".sys"
+      - ".dll"
+  temp:
+    name: "临时文件"
+    extensions:
+      - ".tmp"
+      - ".crdownload"
+      - ".part"
+      - ".log"
+    auto_delete: true
