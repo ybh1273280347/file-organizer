@@ -19,20 +19,13 @@
 ### 从源码安装（推荐）
 
 ```bash
-git clone https://github.com/yourusername/file-organizer.git
+git clone https://github.com/ybh1273280347/file-organizer.git
 cd file-organizer
 pip install -e .
 ```
 
 安装后，即可在终端全局使用 `file-organizer` 命令。
 
-### 直接运行（无需安装）
-
-如果你不想安装，也可以在项目根目录直接运行：
-
-```bash
-python main.py <命令> <参数>
-```
 
 ## 🚀 使用方法
 
